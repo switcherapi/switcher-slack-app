@@ -86,7 +86,7 @@ jobs:
           ref: master
 
       - name: Set up arkade-get
-        uses: alexellis/arkade-get@master
+        uses: alexellis/arkade-get@ef855ee1b53b8e7e3534bbbfe09493be02f0d707
         with:
           kubectl: latest
           kustomize: latest
